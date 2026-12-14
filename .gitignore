@@ -1,0 +1,45 @@
+# PlatformIO build output and local VS Code configuration
+**/.pio/
+**/.vscode/
+
+# Python bytecode, virtual environments, and tool caches
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Python build/package output
+build/
+dist/
+*.egg-info/
+
+# Operator-local settings and recorded video
+/operator/settings.json
+/operator/videos/
+
+# Local environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE metadata
+.idea/
+.vs/

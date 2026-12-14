@@ -1,0 +1,6 @@
+opencv-python
+numpy
+vosk
+sounddevice
+pygame
+Pillow
